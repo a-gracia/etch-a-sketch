@@ -46,7 +46,7 @@ setGrid.addEventListener("click", () => {
 
   while (!validGridSize) {
     // Ask user for grid size
-    gridSize = prompt("Set grid size (max size 64");
+    gridSize = prompt("Set grid size (max size 64)");
     // if grid size is valid, exit loop
     if (gridSize <= 64) {
       validGridSize = true;
